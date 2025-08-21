@@ -1,0 +1,209 @@
+imSession:
+    endPoints:
+        - baseInfo:
+            id: 03061ce0-1d86-426a-9b03-d345e804ecae
+            nickname: 阿尔戈斯
+            state: 1
+            userId: QQ:2235844772
+            groupNum: 17
+            cmdExecutedNum: 3220
+            cmdExecutedLastTime: 1755452446
+            onlineTotalTime: 0
+            platform: QQ
+            relWorkDir: extra/lagrange-qq2235844772
+            enable: true
+            protocolType: onebot
+            isPublic: false
+          adapter:
+            isReverse: false
+            reverseAddr: ""
+            connectUrl: ws://127.0.0.1:54074
+            accessToken: ""
+            useInPackGoCqhttp: true
+            builtinMode: lagrange
+            inPackGoCqLastAutoLoginTime: 0
+            inPackGoCqHttpLoginSucceeded: true
+            inPackGoCqHttpLastRestricted: 0
+            forcePrintLog: false
+            inPackGoCqHttpProtocol: 0
+            inPackGoCqHttpAppVersion: ""
+            inPackGoCqHttpPassword: ""
+            ignoreFriendRequest: false
+            implementation: lagrange
+            useSignServer: false
+            signServerConfig: null
+            extraArgs: ""
+            signServerVer: "30366"
+            signServerName: Lagrange
+deckList:
+    - enable: true
+      errText: ""
+      filename: data\decks\seal.json
+      format: Dice!
+      formatVersion: 1
+      name: SealDice内置牌堆
+      updateUrls: []
+      etag: ""
+      cloud: false
+    - enable: true
+      errText: ""
+      filename: data\decks\占星骰子.json
+      format: Dice!
+      formatVersion: 1
+      name: 占星骰子
+      updateUrls: []
+      etag: ""
+      cloud: false
+    - enable: true
+      errText: ""
+      filename: data\decks\猫品种-于言诺.json
+      format: Dice!
+      formatVersion: 1
+      name: 猫品种
+      updateUrls: []
+      etag: ""
+      cloud: false
+    - enable: true
+      errText: ""
+      filename: data\decks\营地日常.json
+      format: Dice!
+      formatVersion: 1
+      name: 博德之门营地日常
+      updateUrls: []
+      etag: ""
+      cloud: false
+    - enable: true
+      errText: ""
+      filename: data\decks\钓鱼.json
+      format: Dice!
+      formatVersion: 1
+      name: 钓鱼
+      updateUrls: []
+      etag: ""
+      cloud: false
+commandPrefix:
+    - '!'
+    - .
+    - 。
+    - /
+diceMasters:
+    - UI:1001
+    - QQ:648056151
+configVersion: 1
+commandCompatibleMode: true
+lastSavedTime: 2025-08-18T02:03:33.4615815-04:00
+noticeIds: []
+onlyLogCommandInGroup: false
+onlyLogCommandInPrivate: false
+versionCode: 10300
+messageDelayRangeStart: 0.4
+messageDelayRangeEnd: 0.9
+workInQQChannel: true
+QQChannelAutoOn: false
+QQChannelLogMessage: false
+QQEnablePoke: true
+textCmdTrustOnly: true
+ignoreUnaddressedBotCmd: false
+UILogLimit: 0
+friendAddComment: ""
+customReplyConfigEnable: true
+autoReloginEnable: false
+refuseGroupInvite: false
+upgradeWindowId: ""
+upgradeEndpointId: ""
+botExtFreeSwitch: false
+trustOnlyMode: false
+aliveNoticeEnable: false
+aliveNoticeValue: '@every 3h'
+replyDebugMode: false
+playerNameWrapEnable: true
+VMVersionForReply: v1
+VMVersionForDeck: v2
+VMVersionForCustomText: v2
+VMVersionForMsg: v2
+name: default
+dataDir: data/default
+rateLimitEnabled: true
+personalReplenishRate: '@every 3s'
+groupReplenishRate: '@every 3s'
+personalBurst: 5
+groupBurst: 5
+quitInactiveThreshold: 0s
+quitInactiveBatchSize: 10
+quitInactiveBatchWait: 30
+defaultCocRuleIndex: 0
+maxExecuteTime: 12
+maxCocCardGen: 5
+extDefaultSettings:
+    - name: coc7
+      autoActive: true
+      disabledCommand: {coc: false, en: false, li: false, rc/ra: false, rcv/rav: false, sc: false, setcoc: false, st: false, ti: false}
+    - name: reply
+      autoActive: true
+      disabledCommand: {}
+    - name: dnd5e
+      autoActive: true
+      disabledCommand: {cast: false, dnd: false, init: false, rc: false, ri: false, ss: false, st: false, 死亡豁免: false, 长休: false}
+    - name: story
+      autoActive: true
+      disabledCommand: {modu: false, name: false, namednd: false, who: false}
+    - name: log
+      autoActive: true
+      disabledCommand: {log: false, ob: false, sn: false, stat: false}
+    - name: fun
+      autoActive: true
+      disabledCommand: {'&': false, alias: false, check: false, drl: false, dx: false, ek: false, ekgen: false, gugu: false, jrrp: false, jsr: false, ping: false, rsr: false, send: false, text: false, welcome: false, ww: false}
+    - name: deck
+      autoActive: true
+      disabledCommand: {draw: false}
+    - name: billboard
+      autoActive: true
+      disabledCommand: {}
+    - name: team
+      autoActive: true
+      disabledCommand: {team: false}
+    - name: clue
+      autoActive: true
+      disabledCommand: {clue: false}
+    - name: inventory
+      autoActive: true
+      disabledCommand: {inventory: false}
+banList:
+    banBehaviorRefuseReply: true
+    banBehaviorRefuseInvite: true
+    banBehaviorQuitLastPlace: false
+    banBehaviorQuitPlaceImmediately: false
+    banBehaviorQuitIfAdmin: false
+    banBehaviorQuitIfAdminSilentIfNotAdmin: false
+    thresholdWarn: 100
+    thresholdBan: 200
+    autoBanMinutes: 720
+    scoreReducePerMinute: 1
+    scoreGroupMuted: 100
+    scoreGroupKicked: 200
+    scoreTooManyCommand: 100
+    jointScorePercentOfGroup: 0.5
+    jointScorePercentOfInviter: 0.3
+jsEnable: true
+disabledJsScripts: {}
+logSizeNoticeEnable: true
+LogSizeNoticeCount: 500
+mailEnable: false
+mailFrom: ""
+mailPassword: ""
+mailSmtp: ""
+newsMark: 40804ff2f85157da01a6f2cfa834c089
+enableCensor: false
+censorMode: 0
+censorThresholds: {}
+censorHandlers: {}
+censorScores: {}
+censorCaseSensitive: false
+censorMatchPinyin: false
+censorFilterRegexStr: ""
+publicDiceEnable: false
+publicDiceId: ""
+publicDiceName: ""
+publicDiceBrief: ""
+publicDiceNote: ""
+publicDiceAvatar: ""

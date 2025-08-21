@@ -1,0 +1,53 @@
+diceConfigs:
+    - commandCompatibleMode: true
+      lastSavedTime: null
+      noticeIds: []
+      onlyLogCommandInGroup: false
+      onlyLogCommandInPrivate: false
+      versionCode: 0
+      messageDelayRangeStart: 0
+      messageDelayRangeEnd: 0
+      workInQQChannel: false
+      QQChannelAutoOn: false
+      QQChannelLogMessage: false
+      QQEnablePoke: false
+      textCmdTrustOnly: false
+      ignoreUnaddressedBotCmd: false
+      UILogLimit: 0
+      friendAddComment: ""
+      customReplyConfigEnable: false
+      autoReloginEnable: false
+      refuseGroupInvite: false
+      upgradeWindowId: ""
+      upgradeEndpointId: ""
+      botExtFreeSwitch: false
+      trustOnlyMode: false
+      aliveNoticeEnable: false
+      aliveNoticeValue: ""
+      replyDebugMode: false
+      playerNameWrapEnable: false
+      VMVersionForReply: ""
+      VMVersionForDeck: ""
+      VMVersionForCustomText: ""
+      VMVersionForMsg: ""
+      name: default
+      dataDir: data\default
+serveAddress: 0.0.0.0:3211
+webUIAddress: ""
+helpDocEngineType: 0
+UIPasswordFrontendSalt: GOGmNTZ6fFZPfbcbOBS9W5i5g5vFzzOo
+uiPasswordHash: ""
+accessTokens:
+    - Q!TKRv4k!60GrkKiPQIr4DnNX9Is9Z6cTMHWIO!S1DrzdwfCNRaWkRETvzprvq6g:0000000067b1d381
+    - PMeWDqhbtq0KUBXfchT29nQ0kKMsZ1OWf@1jba6b23pi3h!lAeHz8TeJlwbQod9g:0000000068367462
+autoBackupEnable: true
+autoBackupTime: '@every 12h'
+autoBackupSelection: 0
+backupClean:
+    strategy: 0
+    keepCount: 0
+    keepDur: 0
+    trigger: 0
+    cron: ""
+serviceName: ""
+configVersion: 9914

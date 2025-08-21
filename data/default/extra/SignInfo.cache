@@ -1,0 +1,104 @@
+[
+  {
+    "version": "25765",
+    "appinfo": {
+      "AppClientVersion": 25765,
+      "AppId": 1600001615,
+      "AppIdQrCode": 13697054,
+      "CurrentVersion": "3.2.10-25765",
+      "Kernel": "Linux",
+      "MainSigMap": 169742560,
+      "MiscBitmap": 32764,
+      "NTLoginType": 1,
+      "Os": "Linux",
+      "PackageName": "com.tencent.qq",
+      "PtVersion": "2.0.0",
+      "SsoVersion": 19,
+      "SubAppId": 537234773,
+      "SubSigMap": 0,
+      "VendorOs": "linux",
+      "WtLoginSdk": "nt.wtlogin.0.0.1"
+    },
+    "servers": [
+      {
+        "name": "海豹",
+        "url": "https://lwxmagic.sealdice.com/api/sign/25765",
+        "selected": true
+      },
+      {
+        "name": "海豹V2",
+        "url": "https://lwxmagic3.sealdice.com/api/sign/25765"
+      },
+      {
+        "name": "Lagrange",
+        "url": "https://sign.lagrangecore.org/api/sign/25765"
+      },
+      {
+        "name": "aaa1",
+        "url": "https://lagrmagic.cblkseal.tech/api/sign/25765"
+      },
+      {
+        "name": "error",
+        "url": "http://106.54.14.24:8082/api/sign/25765",
+        "ignored": true
+      }
+    ],
+    "note": "该版本过旧，可能导致Code45无法登录"
+  },
+  {
+    "version": "30366",
+    "appinfo": {
+      "AppClientVersion": 30366,
+      "AppId": 1600001615,
+      "AppIdQrCode": 13697054,
+      "CurrentVersion": "3.2.15-30366",
+      "Kernel": "Linux",
+      "MainSigMap": 169742560,
+      "MiscBitmap": 32764,
+      "NTLoginType": 1,
+      "Os": "Linux",
+      "PackageName": "com.tencent.qq",
+      "PtVersion": "2.0.0",
+      "SsoVersion": 19,
+      "SubAppId": 537258424,
+      "SubSigMap": 0,
+      "VendorOs": "linux",
+      "WtLoginSdk": "nt.wtlogin.0.0.1"
+    },
+    "servers": [
+      {
+        "name": "海豹",
+        "url": "https://lwxmagic.sealdice.com/api/sign/30366",
+        "note": "部分地区用户可能无法连接"
+      },
+      {
+        "name": "海豹V2",
+        "url": "https://lwxmagic3.sealdice.com/api/sign/30366",
+        "selected": true
+      },
+      {
+        "name": "Lagrange",
+        "url": "https://sign.lagrangecore.org/api/sign/30366"
+      },
+      {
+        "name": "雪桃-主要",
+        "url": "https://seal.sign.backbone.xuetao.online/api/sign/30366"
+      },
+      {
+        "name": "雪桃-备用",
+        "url": "https://seal.sign.xuetao.online/api/sign/30366",
+        "note": "请尽量使用雪桃-主要，仅在雪桃主线无法使用时使用备用线"
+      },
+      {
+        "name": "aaa1",
+        "url": "https://lagrmagic.cblkseal.tech/api/sign/30366"
+      },
+      {
+        "name": "error",
+        "url": "http://106.54.14.24:8084/api/sign/30366",
+        "ignored": true
+      }
+    ],
+    "selected": true
+  }
+]

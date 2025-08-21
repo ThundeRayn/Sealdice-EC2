@@ -1,0 +1,150 @@
+enable: true
+interval: 0
+items:
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 打波塞冬
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 狗勾回旋踢！一脚踹在波塞冬身上
+              - 1
+            - - 气势汹汹地冲波塞冬狂吠
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 阿喀琉斯
+        - condType: textMatch
+          matchType: matchContains
+          value: 咬
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 冲他狂吠
+              - 1
+            - - 扑上去就是一口！
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 阿尔戈斯
+        - condType: textMatch
+          matchType: matchContains
+          value: 唱
+        - condType: textMatch
+          matchType: matchContains
+          value: 歌
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 嗷呜嗷呜嗷嗷
+              - 1
+            - - 嗷————呜——————
+              - 1
+            - - 阿尔戈斯睡着了，没有听见
+              - 1
+            - - 600 striiiiiike——————!
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 不
+        - condType: textMatch
+          matchType: matchContains
+          value: 打架
+        - condType: textMatch
+          matchType: matchContains
+          value: 可以
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 阿尔戈斯点了点头
+              - 1
+            - - 阿尔戈斯把你的建议记在了小小的狗脑袋里
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchPrefix
+          value: 阿尔戈斯
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 歪头。
+              - 1
+            - - 汪！
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 握爪
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 把爪爪搭上来了
+              - 1
+            - - 阿尔戈斯东张西望
+              - 1
+            - - 用爪爪乱扒拉
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 立正
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 狗勾立正！
+              - 1
+            - - 阿尔戈斯没有听懂，嗷呜了一声顺势倒下了
+              - 1
+            - - 高兴地乱转
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 乖狗狗
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 立正！
+              - 1
+            - - 摇头晃脑
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 好狗狗
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - （摇尾巴）
+              - 1
+            - - 阿尔戈斯出击，扑倒！
+              - 1
+name: ""
+author: []
+version: ""
+createTimestamp: 0
+updateTimestamp: 0
+desc: ""
+conditions: []
